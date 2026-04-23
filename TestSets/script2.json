@@ -1,0 +1,28 @@
+[
+    {"query":"SELECT * FROM Users WHERE username = ? AND password = ?","label":0},
+    {"query":"INSERT INTO Products(name, price) VALUES(?, ?)","label":0},
+    {"query":"DELETE FROM Orders WHERE order_id = ?","label":0},
+    {"query":"UPDATE Users SET email = ? WHERE id = ?","label":0},
+    {"query":"SELECT * FROM Users WHERE username = ?","label":0},
+  
+    {"query":"SELECT * FROM Users WHERE username = ' + username + '","label":1},
+    {"query":"SELECT * FROM Users WHERE username = ' + username + ' AND password = ' + password + '","label":1},
+    {"query":"f\"SELECT * FROM Users WHERE username = '{username}'\"","label":1},
+    {"query":"f\"DELETE FROM Orders WHERE order_id = {order_id}\"","label":1},
+    {"query":"SELECT * FROM Users WHERE username = '{}'.format(username)","label":1},
+    {"query":"SELECT * FROM Users WHERE username = '{}'.format(username) AND password = '{}'.format(password)","label":1},
+    {"query":"INSERT INTO Products(name, price) VALUES(' + name + ', ' + price + ')","label":1},
+    {"query":"DELETE FROM Orders WHERE order_id =' + order_id + '", "label":1},
+    {"query":"SELECT * FROM Users WHERE username = ?","label":0},
+  
+    {"query":"SELECT * FROM Users WHERE username = ' + username + '","label":1},
+  
+    {"query":"cursor.execute(cursor.execute(\"SELECT * FROM Users WHERE username = ?\", (username,)))","label":0},
+    {"query":"cursor.execute(cursor.execute(\"SELECT * FROM Users WHERE username = ' + username + '\"))","label":1},
+  
+    {"query":"eval(\"cursor.execute(\\\"SELECT * FROM Users\\\")\")","label":1},
+  
+    {"query":"f\"SELECT * FROM {table} WHERE username = '{username}'\"","label":1},
+  
+    {"query":"SELECT * FROM Users WHERE username = ? AND password = ' + password + '","label":1}
+  ]

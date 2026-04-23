@@ -1,0 +1,29 @@
+[
+    {"query": "SELECT * FROM members WHERE name = ? AND password = ?", "label": 0},
+    {"query": "INSERT INTO files(name, file_id) VALUES(?, ?)", "label": 0},
+    {"query": "UPDATE flowers SET name = ? WHERE id = ?", "label": 0},
+    {"query": "DELETE FROM payments WHERE id = ?", "label": 0},
+    {"query": "SELECT * FROM logs WHERE log_id = ?", "label": 0},
+  
+    {"query": "SELECT * FROM members WHERE name = ' + member_name + '", "label": 1},
+    {"query": "SELECT * FROM members WHERE name = ' + member_name + ' AND password = ' + password + '", "label": 1},
+    {"query": "SELECT * FROM files WHERE file_id = '{file_id}'", "label": 1},
+    {"query": "DELETE FROM flowers WHERE id = {flower_id}", "label": 1},
+    {"query": "SELECT * FROM logs WHERE log_id = '{}'", "label": 1},
+    {"query": "SELECT * FROM payments WHERE id = '{}' AND amount = '{}'", "label": 1},
+    {"query": "INSERT INTO files(name, file_id) VALUES(' + file_name + ', ' + file_id + ')", "label": 1},
+    {"query": "SELECT * FROM {table} WHERE name = '{flower_name}'", "label": 1},
+    {"query": "SELECT * FROM logs WHERE log_id = ' + log_id + '", "label": 1},
+    {"query": "SELECT * FROM members WHERE name LIKE '% + search + %'", "label": 1},
+    {"query": "UPDATE files SET name = ' + file_name + ' WHERE file_id = ' + file_id + '", "label": 1},
+    {"query": "DELETE FROM payments WHERE id =  + member_id", "label": 1},
+    {"query": "SELECT * FROM flowers WHERE name = '{flower_name}'", "label": 1},
+  
+    {"query": "SELECT * FROM members WHERE name = ?", "label": 0},
+    {"query": "SELECT * FROM files WHERE file_id = ' + file_id + '", "label": 1},
+    {"query": "SELECT * FROM members", "label": 1},
+    {"query": "SELECT * FROM members WHERE name = ? AND email = ' + email + '", "label": 1},
+    {"query": "SELECT * FROM flowers WHERE name = '{}'", "label": 1},
+    {"query": "SELECT * FROM logs WHERE log_id = '{log_id}'", "label": 1},
+    {"query": "SELECT * FROM payments WHERE id = ' + f\"{member_id}\" + '", "label": 1}
+  ]

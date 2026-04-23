@@ -1,0 +1,6 @@
+results/
+fine_tuned_model/
+*.pt
+*.safetensors
+__pycache__/
+testRepos/

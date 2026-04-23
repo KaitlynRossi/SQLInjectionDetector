@@ -1,0 +1,49 @@
+[
+    {"query": "SELECT * FROM Users WHERE DOB = ? AND password = ? ", "label": 0},
+    {"query": "SELECT id, preferences FROM Users WHERE email = ?", "label": 0},
+    {"query": "SELECT COUNT(*) FROM Admin WHERE name = ? AND email = ?", "label": 0},
+    {"query": "SELECT last_login FROM Users WHERE active = ?", "label": 0},
+    {"query": "SELECT * FROM Accounts WHERE account_number = ?", "label": 0},
+
+    {"query": "INSERT INTO Orders VALUES (?, ?, ?)", "label": 0},
+    {"query": "INSERT INTO Accounts(start_amount) VALUES (?)", "label": 0},
+    {"query": "INSERT INTO ?(user_id, action) VALUES( ?, ?)", "label": 0},
+    {"query": "INSERT INTO Customers(?, ?) VALUES(?, ?)", "label": 0},
+    {"query": "INSERT INTO Inventory(name) VALUES(?)", "label": 0},
+
+    {"query": "UPDATE Users SET email = ? WHERE DOB = ?", "label": 0},
+    {"query": "UPDATE Orders SET order_number = ? WHERE order_item = ? AND order_price = ?", "label": 0},
+    {"query": "UPDATE Customers SET customer_name = ? WHERE created_date = ? AND order_number = ?", "label": 0},
+    {"query": "UPDATE ? SET description = ? WHERE product_id = ?", "label": 0},
+    {"query": "UPDATE Accounts SET account_number = ? WHERE username = ?", "label": 0},
+    
+    {"query": "DELETE FROM Customers WHERE name = ? AND total_spent = ?", "label": 0},
+    {"query": "DELETE FROM Orders WHERE order_id = ?", "label": 0},
+    {"query": "DELETE FROM ? WHERE account_number = ? AND last_login = ?", "label": 0},
+    {"query": "DELETE FROM Products WHERE classification = ? AND product_number = ?", "label": 0},
+    {"query": "DELETE FROM Numbers WHERE price = '? AND value = ?", "label": 0},
+
+    {"query": "SELECT * FROM Users WHERE DOB = ' + {dob} + ' AND password = ' + {password} + '", "label": 1},
+    {"query": "SELECT id, preferences FROM Users WHERE email = ' + {email} + '", "label": 1},
+    {"query": "SELECT COUNT(*) FROM Admin WHERE name = ' + {name} + ' AND email = ?", "label": 1},
+    {"query": "SELECT last_login FROM Users WHERE active = {active}", "label": 1},
+    {"query": "SELECT * FROM Accounts WHERE account_number = {account_number}", "label": 1},
+
+    {"query": "INSERT INTO Orders VALUES (' + {created_date} + ', ' + {shipping_address} + ', ' + {order_number} + ')", "label": 1},
+    {"query": "INSERT INTO Accounts(start_amount) VALUES (' + start_amount + ')", "label": 1},
+    {"query": "INSERT INTO {logs}(user_id, action) VALUES( + user_id + , + action +)", "label": 1},
+    {"query": "INSERT INTO Customers({order_number}, {items}) VALUES(?, ?)", "label": 1},
+    {"query": "INSERT INTO Inventory(name) VALUES(' + {name} + ')", "label": 1},
+
+    {"query": "UPDATE Users SET email = ' + email + ' WHERE DOB = ' + dob + '", "label": 1},
+    {"query": "UPDATE Orders SET order_number = ' + {order_number} + ' WHERE order_item = ' + {order_item} + ' AND order_price = ' + {order_price} + '", "label": 1},
+    {"query": "UPDATE Customers SET customer_name = ' + {customer_name} + ' WHERE created_date = ' + {created_date} + ' AND order_number = ' + {order_number} + '", "label": 1},
+    {"query": "UPDATE {products} SET description = ' + {description} + ' WHERE product_id = ' + {product_id} + '", "label": 1},
+    {"query": "UPDATE Accounts SET account_number = ? WHERE username = ' + {username} + '", "label": 1},
+
+    {"query": "DELETE FROM Customers WHERE name = ' + name + ' AND total_spent = ' + total_spent + '", "label": 1},
+    {"query": "DELETE FROM Orders WHERE order_id = ' + order_id + '", "label": 1},
+    {"query": "DELETE FROM {accounts} WHERE account_number = ' + account_number + ' AND last_login = ' + last_login + '", "label": 1},
+    {"query": "DELETE FROM Products WHERE classification = ' + {classification} + ' AND product_number = ' + {product_number} + '", "label": 1},
+    {"query": "DELETE FROM Numbers WHERE price = '{}' AND value = '{}'", "label": 1}
+]
